@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buatan Ripki</title>
+
+<style>
+body{
+    margin:0;
+    background:#ececec;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+.container{
+    max-width:400px;
+    margin:auto;
+    padding:20px;
+}
+
+.title{
+    color:#5c1499;
+    font-size:50px;
+    font-weight:bold;
+    font-style:italic;
+    margin-top:20px;
+}
+
+.avatar{
+    width:260px;
+    height:260px;
+    object-fit:cover;
+    margin:20px auto;
+    display:block;
+}
+
+.logo{
+    color:#d62828;
+    font-size:55px;
+    font-style:italic;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.item{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin:15px 0;
+    font-size:18px;
+}
+
+.switch{
+    position:relative;
+    width:45px;
+    height:24px;
+}
+
+.switch input{
+    display:none;
+}
+
+.slider{
+    position:absolute;
+    inset:0;
+    background:#bbb;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.slider:before{
+    content:"";
+    position:absolute;
+    width:18px;
+    height:18px;
+    left:3px;
+    top:3px;
+    background:white;
+    border-radius:50%;
+    transition:.3s;
+}
+
+input:checked + .slider{
+    background:#4caf50;
+}
+
+input:checked + .slider:before{
+    transform:translateX(21px);
+}
+
+input[type=text]{
+    width:220px;
+    border:none;
+    border-bottom:2px solid #6a8f52;
+    background:transparent;
+    font-size:20px;
+    text-align:center;
+    outline:none;
+    margin-top:15px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 35px;
+    border:none;
+    background:#ddd;
+    cursor:pointer;
+    box-shadow:0 2px 5px rgba(0,0,0,.2);
+    font-weight:bold;
+}
+
+.progress{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:50px;
+}
+
+.bar{
+    width:50px;
+    height:3px;
+    background:#777;
+}
+
+.bar.active{
+    background:#000;
+}
+
+.verify{
+    margin-top:25px;
+    color:#333;
+}
+
+.circle{
+    width:22px;
+    height:22px;
+    border:3px solid #648a4e;
+    border-radius:50%;
+    display:inline-block;
+    vertical-align:middle;
+    margin-right:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title">Buatan Ripki</div>
+
+    <img src="https://via.placeholder.com/260"
+         class="avatar"
+         alt="avatar">
+
+    <div class="logo">APK BUG Ripzyy</div>
+
+    <div class="item">
+        <span style="color:#7a1353;">Spam Delay</span>
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="item">
+        <span style="color:#4aa3ff;">Bug hp sendiri☠️</span>
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="item">
+        <span style="color:#7f8cff;">Freeze</span>
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="item">
+        <span style="color:#00bcd4;">Force close</span>
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <input type="text" placeholder="628xxxxxxxxxx">
+
+    <br>
+
+    <button onclick="openData()">OPEN ✅</button>
+    <div class="progress">
+
+    </div>
+
+</div>
+
+<script>
+function openData(){
+    const nomor = document.querySelector("input").value;
+
+    if(!nomor){
+        alert("Masukkan nomor terlebih dahulu");
+        return;
+    }
+
+    alert("Nomor: " + nomor);
+}
+</script>
+
+</body>
+</html>
